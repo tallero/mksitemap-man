@@ -2,7 +2,7 @@
    SPDX-License-Identifier: AGPL-3.0-or-later
 
    -------------------------------------------------------
-   Copyright © 2024, 2025, 2026
+   Copyright © 2024, 2025, 2026, 2027
                Pellegrino Prevete
 
    All rights reserved
@@ -30,101 +30,61 @@
 .. role:: command(strong)
 .. role:: subcommand(strong)
 
-=====
-ur
-=====
+:lang: en
 
-------------------
-User Repository
-------------------
-:Version: ur |version|
+============
+mksitemap
+============
+
+---------------------
+Creates sitemaps
+---------------------
+:Version: mksitemap |version|
 :Manual section: 1
 
 Synopsis
 ========
 
-:command:`ur` *[options]* *package*
+:command:`mksitemap` *[options]* *input-directory* *output-file*
 
 Description
 ===========
 
-:command:`ur` is the reference implementation of the Ur,
-the decentralized, distributed, uncensorable, undeletable,
-permissionless user repository and application store
-of Life and DogeOS.
+Creates a sitemap which maps HTML files in a directory tree
+with a website.
 
-Publishing
+Arguments
 ===========
 
-Applications can be permissionless published on the
-User Repository using the reference *pub* [1]
-publishing tool.
+*input-directory*
 
-Check out pub manual to learn how to publish
-applications.
+   Input directory tree.
+ 
 
-While not strictly required, in order to have
-their applications globally shown to users
-of the ur applications, developers must
-register to the repository using the
-*ur-publishers* program.
+*output-file*
 
-Registration is permissionless, still a small
-anti-spam enrolling fee is active to avoid
-package name squatting and common spam.
+  Output sitemap file.
+  Default: 'sitemap.xml'.
 
-Networks
-==========
-
-Currently available networks are
-Gnosis and DogeChain, respectively
-for purchasing and selling applications
-with Dollars and Dogecoins.
 
 Options
 =========
 
--S package-origin
-
-  Package origin, it can be
-  'ur' and 'fur'.
-
-
--P package-publisher
-
-  Package publisher.
-
-
--r target-revision
-
-  Package target revision.
-
-
--w work-dir
-
-  Work directory.
-
-
--b <y/n>
-
-  Whether to run the program
-  after installed.
-
--d <y/n>
-
-  Whether to skip dependencies
-  check when installing.
 
 -h
+--help
 
   Displays help message.
 
 
 -c
+--color
 
   Enable color output.
 
+
 -v
+--verbose
 
   Enable verbose output
 
@@ -132,7 +92,7 @@ Options
 Bugs
 ====
 
-https://github.com/themartiancompany/ur/-/issues
+https://github.com/themartiancompany/mksitemap/-/issues
 
 
 Copyright
@@ -144,11 +104,8 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-:man:`ur-package-info`
-:man:`ur-packages`
-:man:`ur-publishers`
-:man:`ur-purchase`
-:man:`pub`
-:man:`aspe`
+:man:`alsangue`
+
+  Builds static websites.
 
 .. include:: variables.rst
